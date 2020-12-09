@@ -1,1 +1,2 @@
-Welcome to the UE4-plugin-Multiplayer-Weapon-Manager-Beta wiki!
+Скоро здесь появится информация по плагину
+
