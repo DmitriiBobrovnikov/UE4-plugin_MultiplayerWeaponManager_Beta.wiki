@@ -22,6 +22,11 @@ p/s скоро появится документация по огнестрел
 
 ![preview](https://github.com/DmitriiBobrovnikov/UE4-plugin_MultiplayerWeaponManager_Beta/blob/gh-pages/Screenshots/Screenshot_9.png)
 
+
+## !!!!помните что эти события происходят на стороне сервера!!!! 
+
+
+
 * 4.заполните базовые настройки для оружия заполнить настройки можно в ручную и с помощью таблицы
   без таблицы:
 
@@ -69,4 +74,16 @@ p/s скоро появится документация по огнестрел
 смотри картинку ниже
 ![preview](https://github.com/DmitriiBobrovnikov/UE4-plugin_MultiplayerWeaponManager_Beta/blob/gh-pages/Screenshots/Screenshot_19.png)
 
-## !!!!помните что эти события происходят на стороне сервера!!!! 
+  С таблицей
+ 
+> в настройках оружия установить галочку в положение включено в переменной "IsUseDataTable"
+> появится возможность поставить таблицу и ее элемент в переменную "WeaponData" при этом остальные параметры станут не активными
+> создайте ассет DataTable с типом таблицы Weapon 
+
+> ![preview](https://github.com/DmitriiBobrovnikov/UE4-plugin_MultiplayerWeaponManager_Beta/blob/gh-pages/Screenshots/Screenshot_20.png)
+
+> заполните его по аналогии с параметрами выше
+> ## p/s на данный момент таблица не полная по этому предпочтительнее использовать параметры класса
+
+> ![preview](https://github.com/DmitriiBobrovnikov/UE4-plugin_MultiplayerWeaponManager_Beta/blob/gh-pages/Screenshots/Screenshot_21.png)
+
