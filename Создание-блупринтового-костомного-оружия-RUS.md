@@ -27,26 +27,43 @@ p/s скоро появится документация по огнестрел
 
 > Weapon type: - нужен для определения сокета а также возможно использовать для определения типа анимации и тд
 > для получения данных в коде можно использовать функцию (GetWeaponType) в оружии а также из компонента
+
+>![preview](https://github.com/DmitriiBobrovnikov/UE4-plugin_MultiplayerWeaponManager_Beta/blob/gh-pages/Screenshots/GetWeaponType.png)
+
 > следующей цепочкой (GameWeaponManager->GetCurrentWeapon->GetWeaponType)
 > ## !!! не работает при переопределении эвента без CallParent Function  
 
 > CoolDownTime: - Время в секундах обозначает сколько будет продолжатся cooldown до возможности повторного использования оружия 
 > можно получить значения при обращении к переменной CoolDownTime
+
+>![preview](https://github.com/DmitriiBobrovnikov/UE4-plugin_MultiplayerWeaponManager_Beta/blob/gh-pages/Screenshots/CoolDownTime.png)
+
 > ## !!! не работает при переопределении эвента без CallParent Function 
 
 > CoolDownFightReset: - Время в секундах при котором после завершения использования оружия, отчитывает время до завершения режима боя
 > который начинается после использования оружия 
 > статус "В Бою" можно получить при вызове функции (Get Is Fight)
+
+>![preview](https://github.com/DmitriiBobrovnikov/UE4-plugin_MultiplayerWeaponManager_Beta/blob/gh-pages/Screenshots/GetIsFight.png)
+
 > можно получить значения при обращении к переменной CoolDownTimeFightReset
+
+>![preview](https://github.com/DmitriiBobrovnikov/UE4-plugin_MultiplayerWeaponManager_Beta/blob/gh-pages/Screenshots/CoolDownTimeFightReset.png)
+
 > ## !!! не работает при переопределении эвента без CallParent Function  
 
 > Damage Наносимый урон при попадании по цели 
 > можно получить значения при обращении к переменной Damage
+
+>![preview](https://github.com/DmitriiBobrovnikov/UE4-plugin_MultiplayerWeaponManager_Beta/blob/gh-pages/Screenshots/Damage.png)
+
 > ## !!! пока наносит либо при использовании любых функции (Applay damage) или же в наследниках класса BaseFireWeapon см инструкцию к BaseFireWeapon
 
 > CurrentAmmo текущие количество патронов в оружии
 > патроны отнимает самостоятельно при использовании на эвент Fire CallParent Function  
 > можно получить значения при обращении к переменной CurrentAmmo
+
+>![preview](https://github.com/DmitriiBobrovnikov/UE4-plugin_MultiplayerWeaponManager_Beta/blob/gh-pages/Screenshots/CurrentAmmo.png)
 
 
 смотри картинку ниже
